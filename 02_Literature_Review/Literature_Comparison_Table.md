@@ -34,3 +34,15 @@
 6. More research is needed in the Pakistani rural context.
 
 **Note:** This is an initial literature screening table. Complete paper titles, author names, publication details, DOI links, methods and findings must be verified against the original publications before treating these entries as final references.
+
+## Snowballing
+
+Snowballing was conducted by examining the reference lists of relevant research papers to identify additional studies related to rural mobile health applications, usability, accessibility, and healthcare-worker experiences.
+
+One relevant study identified through this process was:
+
+**Zaidi et al. (2020).** Operability, Acceptability, and Usefulness of a Mobile App to Track Routine Immunization Performance in Rural Pakistan: Interview Study Among Vaccinators and Key Informants.
+
+DOI: https://doi.org/10.2196/16081
+
+This study is relevant because it examines the usability and acceptability of a mobile health application in rural Pakistan from the perspective of healthcare workers.
