@@ -47,8 +47,14 @@ DOI: https://doi.org/10.2196/16081
 
 This study is relevant because it examines the usability and acceptability of a mobile health application in rural Pakistan from the perspective of healthcare workers.
 
-| # | Study (Year) | Method / Participants | Main Findings | Research Gap |
-|---|---|---|---|---|
-| 21 | Operability, Usefulness, and Task-Technology Fit of an mHealth App in Pakistan and Afghanistan (2020) | Qualitative study; 8 focus group discussions with community health workers and Lady Health Workers. | The app supported health education, registration and follow-ups. Connectivity and data-entry difficulties were reported. | Further research is needed on end-user experiences and usability in resource-constrained settings. |
-| 22 | Health Workers' Experience of a Digital Health Intervention in Karachi, Pakistan (2022) | Mixed-method study; 93 questionnaire respondents and 48 participants in 6 focus group discussions. | Most participants found the interface easy to use, but network and data-synchronisation problems affected service quality. | Further investigation is needed into usability among patients and people in rural communities. |
-| 23 | A Qualitative Study of the mPareshan Intervention in Rural Pakistan (2025) | Qualitative study; 8 focus group discussions and 18 in-depth interviews with relevant stakeholders. | Community health workers were considered trustworthy. Internet connectivity and workload were implementation barriers. | Further research is needed to address implementation barriers and investigate user experiences with digital health applications. |
+| No. | Study | Method | Participants | Key Findings | Research Gap |
+|---|---|---|---|---|---|
+| 21 | *Operability, Usefulness, and Task-Technology Fit of an mHealth App for Delivering Primary Health Care Services by Community Health Workers in Underserved Areas of Pakistan and Afghanistan* (2020) | Qualitative exploratory study using 8 focus group discussions. | 54 Lady Health Workers in Pakistan and 42 Community Health Workers in Afghanistan. | The app supported health education, communication, immunisation follow-ups and record keeping. Participants also reported connectivity problems and difficulties with some data-entry features. | The study focused on health workers rather than directly examining rural patients' usability needs and trust in health applications. |
+| 22 | *Health Workers’ Experience of a Digital Health Intervention Implemented in Peri-Urban Communities in Karachi, Pakistan* (2022) | Mixed-methods study using a questionnaire and 6 focus group discussions. | 93 questionnaire respondents and 48 focus group participants, including community health workers, midwives and physicians. | Most participants found the application useful and easy to use. However, network connectivity and data synchronisation affected service quality. | The study focused on frontline health workers in peri-urban Karachi. Further research is needed on rural patients' usability experiences and trust factors. |
+| 23 | *A Qualitative Study Assessing Acceptability and Appropriateness of a Technology-Assisted Mental Health Intervention by Community Frontline Workers: mPareshan Implementation Research in Rural Pakistan* (2025) | Qualitative study using 8 focus group discussions and 18 in-depth interviews. | Community participants, Lady Health Workers, Lady Health Supervisors and policymakers in rural Pakistan. | The study explored the acceptability and appropriateness of a technology-assisted mental health intervention and identified implementation barriers and facilitators. | The study focused on a specific mental health intervention and frontline workers. Broader research is needed on rural users' general health-app usability, health-information comprehension and trust. |
+
+**Verified references:**
+
+1. https://doi.org/10.2196/18414
+2. https://doi.org/10.1177/20552076221129076
+3. https://doi.org/10.1186/s12888-024-06459-8
