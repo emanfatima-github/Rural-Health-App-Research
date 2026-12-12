@@ -46,3 +46,9 @@ One relevant study identified through this process was:
 DOI: https://doi.org/10.2196/16081
 
 This study is relevant because it examines the usability and acceptability of a mobile health application in rural Pakistan from the perspective of healthcare workers.
+
+| # | Study (Year) | Method / Participants | Main Findings | Research Gap |
+|---|---|---|---|---|
+| 21 | Operability, Usefulness, and Task-Technology Fit of an mHealth App in Pakistan and Afghanistan (2020) | Qualitative study; 8 focus group discussions with community health workers and Lady Health Workers. | The app supported health education, registration and follow-ups. Connectivity and data-entry difficulties were reported. | Further research is needed on end-user experiences and usability in resource-constrained settings. |
+| 22 | Health Workers' Experience of a Digital Health Intervention in Karachi, Pakistan (2022) | Mixed-method study; 93 questionnaire respondents and 48 participants in 6 focus group discussions. | Most participants found the interface easy to use, but network and data-synchronisation problems affected service quality. | Further investigation is needed into usability among patients and people in rural communities. |
+| 23 | A Qualitative Study of the mPareshan Intervention in Rural Pakistan (2025) | Qualitative study; 8 focus group discussions and 18 in-depth interviews with relevant stakeholders. | Community health workers were considered trustworthy. Internet connectivity and workload were implementation barriers. | Further research is needed to address implementation barriers and investigate user experiences with digital health applications. |
