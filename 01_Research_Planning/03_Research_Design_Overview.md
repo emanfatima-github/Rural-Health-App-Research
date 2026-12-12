@@ -62,3 +62,20 @@ The research may face the following limitations:
 - Limited generalisability due to sample size and remote recruitment.
 
 These limitations will be considered when interpreting the findings.
+
+:::writing{variant="document" id="82642"}
+## Low-Fidelity Prototype
+
+A low-fidelity mobile health app prototype was developed using AI-assisted app generation.
+
+The prototype demonstrates:
+- Simple navigation and accessible interface.
+- English, Urdu, and Punjabi (Shahmukhi) language support.
+- General health information in simple language.
+- Privacy information and consent before consultation requests.
+- Online, slow connection, and offline interface states.
+
+**Prototype Link:** https://rural-health-app-pro-m0bl.bolt.host
+
+The prototype is intended for academic usability research and uses sample data. It is not a real healthcare service.
+:::
